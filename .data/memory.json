@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "entries": {
+    "d12f09b0-e4e8-4acb-93b0-1dc450011dd9": {
+      "id": "d12f09b0-e4e8-4acb-93b0-1dc450011dd9",
+      "type": "user",
+      "content": "用户名字是\"愉快滴飞鱼\"",
+      "keywords": [
+        "名字",
+        "愉快滴飞鱼",
+        "用户名"
+      ],
+      "created_at": 1775468925.4582322,
+      "accessed_at": 1775468925.4582322,
+      "access_count": 0,
+      "ttl": null,
+      "importance": 3,
+      "metadata": {}
+    },
+    "e5316293-742b-4131-979d-55d4b2274f27": {
+      "id": "e5316293-742b-4131-979d-55d4b2274f27",
+      "type": "user",
+      "content": "用户所在城市是北京",
+      "keywords": [
+        "北京",
+        "地址",
+        "城市",
+        "所在地"
+      ],
+      "created_at": 1775468999.7253492,
+      "accessed_at": 1775468999.7253492,
+      "access_count": 0,
+      "ttl": null,
+      "importance": 2,
+      "metadata": {}
+    }
+  },
+  "sessions": {},
+  "index": {}
+}
