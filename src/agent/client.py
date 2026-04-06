@@ -24,6 +24,7 @@ class ClaudeClient:
         messages: list[dict[str, Any]],
         tools: list[dict[str, Any]],
         max_tokens: int = 4096,
+        system: str | None = None,
     ) -> Any:
         """Generate a response from Claude.
 
@@ -31,6 +32,7 @@ class ClaudeClient:
             messages: List of message dicts with 'role' and 'content'
             tools: List of tool definitions
             max_tokens: Maximum tokens to generate
+            system: Optional system prompt
 
         Returns:
             Anthropic message response
@@ -40,4 +42,5 @@ class ClaudeClient:
             messages=messages,
             tools=tools,
             max_tokens=max_tokens,
+            system=system,
         )
