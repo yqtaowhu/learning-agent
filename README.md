@@ -1,70 +1,67 @@
 # Learning Agent
 
-A Python agent powered by Claude API, using ReAct (Reasoning + Acting) pattern for intelligent task execution.
+基于 Claude API 的 Python 智能体，采用 ReAct（Reasoning + Acting）模式实现任务执行。
 
-## Features
+## 特性
 
-- **ReAct Loop**: Reasons about tasks and takes actions iteratively
-- **Tool Use**: Execute bash commands, read/write files via Claude API
-- **Memory System**: Short-term session memory + long-term persistent memory
-- **Interactive CLI**: Easy-to-use command-line interface
+- **ReAct 循环**：对任务进行推理并迭代执行操作
+- **工具调用**：通过 Claude API 执行 bash 命令、读写文件
+- **记忆系统**：短期会话记忆 + 长期持久化记忆
+- **交互式命令行**：易于使用的 CLI 界面
 
-## Architecture
+## 项目架构
 
 ```
 src/agent/
-├── __init__.py    # Package exports
-├── client.py      # Claude API client
-├── core.py        # Agent ReAct loop
-├── memory.py      # Short-term + long-term memory
-├── prompts.py     # System prompts
-├── tools.py       # Tool definitions (bash, read_file, write_file)
-└── __main__.py    # Entry point
+├── __init__.py    # 包导出
+├── client.py      # Claude API 客户端
+├── core.py        # Agent ReAct 循环
+├── memory.py      # 短期记忆 + 长期记忆
+├── prompts.py     # 系统提示词
+├── tools.py       # 工具定义（bash, read_file, write_file）
+└── __main__.py    # 入口点
 ```
 
-## Installation
+## 安装
 
 ```bash
 pip install -e ".[dev]"
 ```
 
-## Configuration
+## 配置
 
-Create a `.env` file with your API credentials:
+创建 `.env` 文件并配置 API 凭证：
 
 ```bash
 ANTHROPIC_AUTH_TOKEN=your_api_key_here
-ANTHROPIC_BASE_URL=optional_custom_base_url  # optional
+ANTHROPIC_BASE_URL=optional_custom_base_url  # 可选
 ```
 
-## Usage
+## 使用
 
 ```bash
-# Run interactively
-python -m agent
-
-# Or from project root
+# 交互式运行
 python -m agent
 ```
 
-Type `exit` or `quit` to end the session.
+输入 `exit` 或 `quit` 结束会话。
 
-## Development
+## 开发
 
 ```bash
-# Run tests
+# 运行测试
 pytest
 
-# Lint
+# 代码检查
 ruff check .
 
-# Format
+# 代码格式化
 ruff format .
 ```
 
-## Tech Stack
+## 技术栈
 
 - Python 3.10+
 - Claude API (Anthropic SDK)
-- ReAct reasoning pattern
+- ReAct 推理模式
 - pytest + ruff
